@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <WindowsGshRoot Condition="'$(WindowsGshRoot)' == ''">$(MSBuildThisFileDirectory)..\..\..\..\WindowsGSH</WindowsGshRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="WindowsGSH.Core"><HintPath>$(WindowsGshRoot)\WindowsGSH.Core\bin\Release\net10.0-windows\WindowsGSH.Core.dll</HintPath></Reference>
+    <Reference Include="Microsoft.CodeAnalysis"><HintPath>$(WindowsGshRoot)\bin\Release\net10.0-windows\Microsoft.CodeAnalysis.dll</HintPath></Reference>
+    <Reference Include="Microsoft.CodeAnalysis.CSharp"><HintPath>$(WindowsGshRoot)\bin\Release\net10.0-windows\Microsoft.CodeAnalysis.CSharp.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>
