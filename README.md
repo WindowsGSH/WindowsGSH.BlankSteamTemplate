@@ -2,7 +2,7 @@
 
 [![WindowsGSH](.github/assets/windowsgsh-badge.svg)](https://windowsgsh.com)
 [![Status](https://img.shields.io/badge/status-authoring_template-64748B)](#purpose)
-[![Template version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FWindowsGSH%2FWindowsGSH.BlankSteamTemplate%2Fmain%2FBlankSteamTemplate.mod%2Fmodule.json&query=%24.version&prefix=v&label=template&color=1E8449)](BlankSteamTemplate.mod/module.json)
+[![Template version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FWindowsGSH%2FWindowsGSH.BlankSteamTemplate%2Fmain%2FBlankSteamTemplate.mod%2Fmodule.json&query=%24.version&prefix=v&label=template&color=0F766E)](BlankSteamTemplate.mod/module.json)
 [![Requires WindowsGSH](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FWindowsGSH%2FWindowsGSH.BlankSteamTemplate%2Fmain%2FBlankSteamTemplate.mod%2Fmodule.json%3Fbadge%3Dminimum&query=%24.minimumWindowsGshVersion&prefix=v&label=requires%20WindowsGSH&color=2563EB)](BlankSteamTemplate.mod/module.json)
 [![Licence](https://img.shields.io/badge/licence-MIT-64748B)](LICENSE.md)
 
